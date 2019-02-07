@@ -14,7 +14,7 @@ The team held a 1 hour meeting. All team members were present.
 - [MusicBrainz](https://musicbrainz.org/)
 
 #### Direction
-We are all going to research databases/data scraping over the next week to prepare for our next meeting. Our first steps are too put together the database and gathering all of the data before we start creating the website to display it. 
+We are all going to research databases/data scraping over the next week to prepare for our next meeting. Our first steps are to put together the database and gathering all of the data before we start creating the website to display it. 
 
 # 1/31/19
 
@@ -29,4 +29,4 @@ The team held a 1 hour meeting. All team members present.
 [GitHub Repo](https://github.com/hain222/CS498GroupRepo)
 
 #### Direction
-We are going to schedule a 2nd meeting to discuss what software we will need to use for this project and also to discuss individual roles. 
+We are going to schedule a second meeting to discuss what software we will need to use for this project and also to discuss individual roles. 
