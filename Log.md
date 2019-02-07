@@ -6,6 +6,7 @@ The team held a 1 hour meeting. All team members were present.
 #### Attributions
 - Jordan showed the spotipy functionality
 - Saw an example of a project similar to ISDB (MusicDB)
+- Created a Google Doc for the logs
 
 #### Artifacts
 - [Spotify API](https://developer.spotify.com/documentation/web-api/)
@@ -21,11 +22,11 @@ We are all going to research databases/data scraping over the next week to prepa
 The team held a 1 hour meeting. All team members present.
 
 #### Attributions
-- Created a groupme and slack for team communication
-- Created a google doc for the project proposal
+- Created a GroupMe and Slack for team communication
+- Created a Google Doc for the project proposal
 
 #### Artifacts
-[Github Repo](https://github.com/hain222/CS498GroupRepo)
+[GitHub Repo](https://github.com/hain222/CS498GroupRepo)
 
 #### Direction
 We are going to schedule a 2nd meeting to discuss what software we will need to use for this project and also to discuss individual roles. 
