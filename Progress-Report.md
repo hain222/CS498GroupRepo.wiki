@@ -1,3 +1,20 @@
+# 2/17/19
+
+### Meeting Minutes
+The team held a 1 hour meeting. All members present.
+
+### Attributions
+- Harrison showed a baseline implementation of the ISDB database schema
+- Discussed methods for developing a pipeline that would use spotipy to 
+  populate the SQL database
+
+### Artifacts
+- [Spotify Web Player](https://open.spotify.com/browse/featured)
+
+### Direction
+We are going to use the next week to get a basic pipeline for populating the database. Also planning
+on finishing our user stories and wiki, as well as creating a small demo to show off the database.
+
 # 2/7/19
 
 #### Meeting Minutes
