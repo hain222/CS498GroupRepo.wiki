@@ -6,6 +6,8 @@
 
 # 4/11/19
 
+# 4/5/19
+Iteration 3 Due.
 
 # 4/4/19
 
@@ -15,15 +17,27 @@
 
 # 3/21/19
 
+# 3/18/19
+Iteration 2 Due.
 
 # 3/7/19
 
 
 # 2/28/19
 
+# 2/22/19
+Iteration 1 Due.
 
 # 2/21/19
 
+### Meeting Minutes
+The team held a 1 hour meeting. All members present.
+
+### Attributions
+
+### Artifacts
+
+### Direction
 
 # 2/17/19
 
