@@ -1,5 +1,5 @@
 # 4/25/19
-
+By the finish of the project, we will have a fully functional webpage with a song database. Time permitting we hope to be able to implement a social aspect to the platform as well.
 
 # 4/18/19
 
@@ -8,7 +8,7 @@
 
 # 4/5/19
 Iteration 3 Due.
-
+By iteration 3 we will have the front end done. The website will be up and running and user-friendly. 
 # 4/4/19
 
 
@@ -19,7 +19,7 @@ Iteration 3 Due.
 
 # 3/18/19
 Iteration 2 Due.
-
+By Iteration 2 we want a fully functional and populated database. Beyond this we will start to work on the front end of the website.
 # 3/7/19
 
 
