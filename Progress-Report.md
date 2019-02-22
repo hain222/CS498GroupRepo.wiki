@@ -34,10 +34,11 @@ Iteration 1 Due.
 The team held a 1 hour meeting. All members present.
 
 ### Attributions
-
+-Harrison demonstrated the process of loading data into the SQL database and how to access it from the database.
 ### Artifacts
 
 ### Direction
+At this point, we are ready to demonstrate for Iteration 1. Moving forward we will continue to populate the SQL database with more information and then move on to implementing it into a web page. 
 
 # 2/17/19
 
