@@ -2,14 +2,14 @@
 ### Title: Popularity of Songs/Albums/Artists
 ### Priority: 2
 ### Units(Story Points): 2
-*Story*
+I want to be able to look at albums/artists and easily find the songs that are the most popular among the general public.
 # 2:
 ### Title: Reset Password
 ### Priority: 1
 ### Units(Story Points): 1
-*Story*
+I have forgotten my password and can't access my account. I need to be able to reset my password so I can regain access.
 # 3:
 ### Title: Sorting Songs/Albums/Artists
 ### Priority: 1
 ### Units(Story Points): 3
-*Story*
+I want to be able to sort and filter by songs, albums, and artists. I want to be able to see all of the albums of an artist well organized with the songs within each.
