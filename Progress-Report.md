@@ -20,6 +20,15 @@ By iteration 3 we will have the front end done. The website will be up and runni
 # 3/20/19
 Iteration 2 Due.
 By Iteration 2 we want a fully functional and populated database. Beyond this, we will start to work on the front end of the website.
+# 3/18/19
+### Meeting Minutes
+The team held a 2-hour meeting. All team members were present.
+### Attributions
+-Jordan established the connection between the base Django web page and the SQL database. 
+-Uploaded all necessary files for running Django web page into Github repo and worked on being able to run the server on everyone's own device
+### Artifacts
+### Direction
+We are going to continue to improve the functionality and aesthetic of our web page integrated with the SQL database.
 # 3/7/19
 ### Meeting Pushed Off
 Again, all group members were busy with mid-terms and projects before spring break. We agreed we would look over things individually during spring break in order to prepare for iteration 2.
