@@ -25,6 +25,7 @@ By Iteration 2 we want a fully functional and populated database. Beyond this, w
 The team held a 2-hour meeting. All team members were present.
 ### Attributions
 -Jordan established the connection between the base Django web page and the SQL database
+
 -Uploaded all necessary files for running Django web page into Github repo and worked on being able to run the server on everyone's own device
 ### Artifacts
 ### Direction
