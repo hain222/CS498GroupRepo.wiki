@@ -19,7 +19,7 @@ By iteration 3 we will have the front end done. The website will be up and runni
 
 # 3/18/19
 Iteration 2 Due.
-By Iteration 2 we want a fully functional and populated database. Beyond this we will start to work on the front end of the website.
+By Iteration 2 we want a fully functional and populated database. Beyond this, we will start to work on the front end of the website.
 # 3/7/19
 
 
