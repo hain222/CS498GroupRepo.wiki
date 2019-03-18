@@ -17,15 +17,16 @@ By iteration 3 we will have the front end done. The website will be up and runni
 
 # 3/21/19
 
-# 3/18/19
+# 3/20/19
 Iteration 2 Due.
 By Iteration 2 we want a fully functional and populated database. Beyond this, we will start to work on the front end of the website.
 # 3/7/19
-
+### Meeting Pushed Off
+Again, all group members were busy with mid-terms and projects before spring break. We agreed we would look over things individually during spring break in order to prepare for iteration 2.
 
 # 2/28/19
 ### Meeting Pushed Off
--All group members were busy with upcoming mid-terms and projects. We decided it was in our best interest to push off our meeting and to try to work individually when our schedules permitted.
+All group members were busy with upcoming mid-terms and projects. We decided it was in our best interest to push off our meeting and to try to work individually when our schedules permitted.
 
 # 2/22/19
 Iteration 1 Due.
