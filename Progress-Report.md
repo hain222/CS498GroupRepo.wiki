@@ -24,6 +24,8 @@ By Iteration 2 we want a fully functional and populated database. Beyond this, w
 
 
 # 2/28/19
+### Meeting Pushed Off
+-All group members were busy with upcoming mid-terms and projects. We decided it was in our best interest to push off our meeting and to try to work individually when our schedules permitted.
 
 # 2/22/19
 Iteration 1 Due.
