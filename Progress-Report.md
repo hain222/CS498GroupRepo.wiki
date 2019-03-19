@@ -20,6 +20,14 @@ By iteration 3 we will have the front end done. The website will be up and runni
 # 3/20/19
 Iteration 2 Due.
 By Iteration 2 we want a fully functional and populated database. Beyond this, we will start to work on the front end of the website.
+# 3/19/20
+### Meeting Minutes
+The team held a 2-hour meeting. All team members were present. 
+### Attributions
+-Developing automated tests to check our database as well as integrating Jenkins and our Django web server
+-Going over our presentation for Iteration 2 tomorrow.
+### Direction
+For the next iteration, we will be pulling in more data and making the website more efficient tin displaying and being able to sift through this music data.
 # 3/18/19
 ### Meeting Minutes
 The team held a 2-hour meeting. All team members were present.
@@ -27,6 +35,8 @@ The team held a 2-hour meeting. All team members were present.
 -Jordan established the connection between the base Django web page and the SQL database
 
 -Uploaded all necessary files for running Django web page into Github repo and worked on being able to run the server on everyone's own device
+
+-Developed pages for songs, albums, and artists
 ### Artifacts
 ### Direction
 We are going to continue to improve the functionality and aesthetic of our web page integrated with the SQL database.
