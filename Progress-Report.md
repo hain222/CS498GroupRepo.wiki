@@ -25,6 +25,7 @@ By Iteration 2 we want a fully functional and populated database. Beyond this, w
 The team held a 2-hour meeting. All team members were present. 
 ### Attributions
 -Developing automated tests to check our database as well as integrating Jenkins and our Django web server
+
 -Going over our presentation for Iteration 2 tomorrow.
 ### Direction
 For the next iteration, we will be pulling in more data and making the website more efficient tin displaying and being able to sift through this music data.
