@@ -16,5 +16,5 @@ I want to be able to sort and filter by songs, albums, and artists. I want to be
 # 4:
 ### Title: Seeing Album Art
 ### Priority: 2
-### Units(Story Points):1
+### Units(Story Points): 1
 I would like to be able to see the Album Art. When scrolling it makes it easier to identify the album I am looking for.
