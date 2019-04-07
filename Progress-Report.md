@@ -4,18 +4,15 @@ By the finish of the project, we will have a fully functional webpage with a son
 # 4/18/19
 
 
-# 4/11/19
+# 4/10/19
+Iteration 3 is due by the start of class.
 
-# 4/5/19
-Iteration 3 Due.
-By iteration 3 we will have the front end done. The website will be up and running and user-friendly. 
-# 4/4/19
+# 4/7/19
+### Meeting Minutes
+The team held a 2-hour meeting. All team members were present.
+### Attributions
 
-
-# 3/28/19
-
-
-# 3/21/19
+### Directions
 
 # 3/20/19
 Iteration 2 Due.
