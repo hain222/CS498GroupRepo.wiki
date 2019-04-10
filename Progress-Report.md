@@ -14,30 +14,32 @@ The team held a 2-hour meeting. All team members were present.
 We started implementing some CSS and also working with making it a global website. Towards the end of the meeting, we encountered some issues where we ultimately had to revert to a previous working version of the project.
 ### Directions
 Continue working with the formatting
+
 # 3/20/19
-Iteration 2 Due.
+Iteration 2 due.
+
 By Iteration 2 we want a fully functional and populated database. Beyond this, we will start to work on the front end of the website.
+
 # 3/19/20
 ### Meeting Minutes
 The team held a 2-hour meeting. All team members were present. 
 ### Attributions
--Developing automated tests to check our database as well as integrating Jenkins and our Django web server
-
--Going over our presentation for Iteration 2 tomorrow.
+- Developing automated tests to check our database as well as integrating Jenkins and our Django web server
+- Going over our presentation for Iteration 2 tomorrow.
 ### Direction
 For the next iteration, we will be pulling in more data and making the website more efficient tin displaying and being able to sift through this music data.
+
 # 3/18/19
 ### Meeting Minutes
 The team held a 2-hour meeting. All team members were present.
 ### Attributions
--Jordan established the connection between the base Django web page and the SQL database
-
--Uploaded all necessary files for running Django web page into Github repo and worked on being able to run the server on everyone's own device
-
--Developed pages for songs, albums, and artists
+- Jordan established the connection between the base Django web page and the SQL database
+- Uploaded all necessary files for running Django web page into Github repo and worked on being able to run the server on everyone's own device
+- Developed pages for songs, albums, and artists
 ### Artifacts
 ### Direction
 We are going to continue to improve the functionality and aesthetic of our web page integrated with the SQL database.
+
 # 3/7/19
 ### Meeting Pushed Off
 Again, all group members were busy with mid-terms and projects before spring break. We agreed we would look over things individually during spring break in order to prepare for iteration 2.
@@ -55,7 +57,7 @@ Iteration 1 Due.
 The team held a 1 hour meeting. All members present.
 
 ### Attributions
--Harrison demonstrated the process of loading data into the SQL database and how to access it from the database.
+- Harrison demonstrated the process of loading data into the SQL database and how to access it from the database.
 ### Artifacts
 
 ### Direction
