@@ -1,5 +1,3 @@
-# Team ISDB Proposal
-
 ### Overview
 Users will be able to browse our site to look at Musical artists and various albums released by them. We are aiming for a baseline social platform that users can make their own accounts to talk and comment with each other about their thoughts on said artists/albums if time does not allow for this then our baseline goal is for it to serve as a music search database. 
 
