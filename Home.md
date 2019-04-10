@@ -1,4 +1,6 @@
-### CS498 | Team 3 (ISDB) | Wiki
+### CS498 | ISDB | Wiki
+
+Team 3
 
 * Harrison Inocencio
 * Jordan George
