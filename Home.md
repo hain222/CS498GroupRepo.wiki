@@ -2,7 +2,7 @@
 
 **Group/Team Number:** 3
 
-**Project Name:** ISDB
+**Project Name:** Internet Song Database (ISDB)
 
 **Members**
 
