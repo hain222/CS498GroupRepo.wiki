@@ -52,6 +52,7 @@ Progress: Completed for the home page.
 ### Priority: 2
 ### Units(Story Points): 2
 The list of songs/artists is long and not easily countable. Can this number be made easily known?
+
 Progress: Completed for songs in albums
 # 9
 ### Title: Users Creating Own Accounts
