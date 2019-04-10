@@ -11,9 +11,9 @@ Iteration 3 is due by the start of class.
 ### Meeting Minutes
 The team held a 2-hour meeting. All team members were present.
 ### Attributions
-
+We started implementing some CSS and also working with making it a global website. Towards the end of the meeting, we encountered some issues where we ultimately had to revert to a previous working version of the project.
 ### Directions
-
+Continue working with the formatting
 # 3/20/19
 Iteration 2 Due.
 By Iteration 2 we want a fully functional and populated database. Beyond this, we will start to work on the front end of the website.
