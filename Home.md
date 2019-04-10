@@ -1,6 +1,6 @@
 **Class:** CS 498
 
-**Team Number:** 3
+**Group/Team Number:** 3
 
 **Project Name:** ISDB
 
