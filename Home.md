@@ -1,6 +1,6 @@
-# CS 498 | ISDB | Wiki
-
-##### Team 3
+Class: CS 498
+Team Number: 3
+Project Name: ISDB
 
 ##### Members
 
