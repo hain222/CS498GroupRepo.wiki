@@ -38,6 +38,7 @@ Progress: Albums are displayed, working on displaying album art along with name 
 ### Priority: 5
 ### Units(Story Points): 3
 Who made this site? Can we learn more about them?
+
 Progress: Completed
 # 7:
 ### Title: Seeing Album Art
