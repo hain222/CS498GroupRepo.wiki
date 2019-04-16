@@ -52,7 +52,7 @@ Progress: Completed
 ### Units (Story Points): 1
 I would like to be able to see the Album Art. When scrolling it makes it easier to identify the album I am looking for.
 
-Progress: Completed for the home page.
+Progress: Completed.
 
 # 8
 ### Title: Number of Songs or Albums
@@ -60,7 +60,7 @@ Progress: Completed for the home page.
 ### Units(Story Points): 2
 The list of songs/artists is long and not easily countable. Can this number be made easily known?
 
-Progress: Completed for songs in albums
+Progress: Completed.
 
 # 9
 ### Title: Users Creating Own Accounts
