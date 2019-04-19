@@ -14,7 +14,7 @@ This is a subtask of the first user story. Display date of the album release, co
 
 Progress: This has been implemented.
 
-#3
+# 3
 ### Title: Aligning album art equally
 ### Priority: 1
 ### Units (Story Points): 2
@@ -48,7 +48,7 @@ Progress: Albums are displayed with album art, working on being able to sort the
 
 # 7
 ### Title: Information about creators
-### Priority: 5
+### Priority: 3
 ### Units (Story Points): 1
 Who made this site? Can we learn more about them?
 
@@ -64,7 +64,7 @@ Progress: Completed.
 
 # 9
 ### Title: Number of Songs or Albums
-### Priority: 2
+### Priority: 1
 ### Units(Story Points): 2
 The list of songs/artists is long and not easily countable. Can this number be made easily known?
 
@@ -88,11 +88,11 @@ Progress: Completed
 
 # 12
 ### Title: Reset Password
-### Priority: 1
+### Priority: 2
 ### Units (Story Points): 2
-I have forgotten my password and can't access my account. I need to be able to reset my password so I can regain access.
+I have forgotten my password and can't access my account. I need to be able to reset my password so I can regain access. Subtask of creating accounts.
 
-Progress: Dependent upon creating accounts.
+Progress: Dependent upon creating accounts. 
 
 # 13
 ###: Social Aspect
