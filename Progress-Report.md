@@ -2,7 +2,17 @@
 By the finish of the project, we will have a fully functional webpage with a song database. Time permitting we hope to be able to implement a social aspect to the platform as well.
 
 # 4/18/19
+### Meeting Minutes
+The team held a 2-hour meeting. All members were present. 
 
+### Attributions
+- Jordan and Bryce continued editing formatting on the website for the final presentation.
+- Alex finished developing the user account system
+- Harrison helped in finishing the user account system and developing web page unit tests
+- Bryce worked on the powerpoint slides for the presentation
+
+### Artifacts
+Final Presentation Powerpoint slides ... https://docs.google.com/presentation/d/1eWwOLgA5iBCADM4VDiOGcudwxwNeEnYodWUkmsLmbYk/edit?usp=sharing
 
 # 4/10/19
 Iteration 3 is due by the start of class.
@@ -11,7 +21,7 @@ Iteration 3 is due by the start of class.
 ### Meeting Minutes
 The team held a 2-hour meeting. All team members were present.
 ### Attributions
-We started implementing some CSS and also working with making it a global website. Towards the end of the meeting, we encountered some issues where we ultimately had to revert to a previous working version of the project.
+We started implementing some CSS and also working with making it a global website. Towards the end of the meeting, we encountered some issues where we ultimately had to revert to a previously working version of the project.
 ### Directions
 Continue working with the formatting
 
