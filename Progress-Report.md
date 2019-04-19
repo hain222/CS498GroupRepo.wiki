@@ -1,6 +1,3 @@
-# 4/25/19
-By the finish of the project, we will have a fully functional webpage with a song database. Time permitting we hope to be able to implement a social aspect to the platform as well.
-
 # 4/18/19
 ### Meeting Minutes
 The team held a 2-hour meeting. All members were present. 
@@ -12,7 +9,7 @@ The team held a 2-hour meeting. All members were present.
 - Bryce worked on the powerpoint slides for the presentation
 
 ### Artifacts
-Final Presentation Powerpoint slides ... https://docs.google.com/presentation/d/1eWwOLgA5iBCADM4VDiOGcudwxwNeEnYodWUkmsLmbYk/edit?usp=sharing
+- Final Presentation Powerpoint slides ... https://docs.google.com/presentation/d/1eWwOLgA5iBCADM4VDiOGcudwxwNeEnYodWUkmsLmbYk/edit?usp=sharing
 
 # 4/10/19
 Iteration 3 is due by the start of class.
@@ -21,23 +18,32 @@ Iteration 3 is due by the start of class.
 ### Meeting Minutes
 The team held a 2-hour meeting. All team members were present.
 ### Attributions
-We started implementing some CSS and also working with making it a global website. Towards the end of the meeting, we encountered some issues where we ultimately had to revert to a previously working version of the project.
+- Jordan and Bryce started implementing some CSS to make the website more user-friendly
+- Worked on making it a global website so other people can run it on their own devices
+- Encountered some issues in being able to run the server on all of our VM's which Harrison was eventually able to resolve for us. We had to revert back to a previously functioning version of the project.
+- Discussed our presentation for Iteration 3 of our project
+
+### Artifacts
+N/A
+
 ### Directions
-Continue working with the formatting
+- Continue working with the formatting and how the data is displayed and connections between elements of the data are utilized
 
 # 3/20/19
 Iteration 2 due.
 
-By Iteration 2 we want a fully functional and populated database. Beyond this, we will start to work on the front end of the website.
+By Iteration 3 we want a fully functional and populated database. Beyond this, we will start to work on the front end of the website.
 
 # 3/19/20
 ### Meeting Minutes
 The team held a 2-hour meeting. All team members were present. 
 ### Attributions
-- Developing automated tests to check our database as well as integrating Jenkins and our Django web server
+- Harrison developed automated tests to check our database as well as integrating Jenkins and our Django web server
+- Bryce and Alex updated user stories page
+- Jordan did some formatting for the layout of our web page
 - Going over our presentation for Iteration 2 tomorrow.
 ### Direction
-For the next iteration, we will be pulling in more data and making the website more efficient tin displaying and being able to sift through this music data.
+For the next iteration, we will be pulling in more data and making the website more efficient in displaying and being able to sift through this music data.
 
 # 3/18/19
 ### Meeting Minutes
@@ -46,7 +52,9 @@ The team held a 2-hour meeting. All team members were present.
 - Jordan established the connection between the base Django web page and the SQL database
 - Uploaded all necessary files for running Django web page into Github repo and worked on being able to run the server on everyone's own device
 - Developed pages for songs, albums, and artists
+- Bryce and Alex updated user stories page
 ### Artifacts
+- Now have a website, link to this varies based on who is running the server so we cannot give a link on here.
 ### Direction
 We are going to continue to improve the functionality and aesthetic of our web page integrated with the SQL database.
 
@@ -68,7 +76,9 @@ The team held a 1 hour meeting. All members present.
 
 ### Attributions
 - Harrison demonstrated the process of loading data into the SQL database and how to access it from the database.
+- Bryce and Alex updated user stories page
 ### Artifacts
+-SQL database
 
 ### Direction
 At this point, we are ready to demonstrate for Iteration 1. Moving forward we will continue to populate the SQL database with more information and then move on to implementing it into a web page. 
@@ -85,6 +95,7 @@ The team held a 1 hour meeting. All members present.
 
 ### Artifacts
 - [Spotify Web Player](https://open.spotify.com/browse/featured)
+-CSV file populated with song data via spotipy
 
 ### Direction
 We are going to use the next week to get a basic pipeline for populating the database. Also planning
