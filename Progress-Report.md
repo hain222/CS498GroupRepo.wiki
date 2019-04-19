@@ -42,6 +42,10 @@ The team held a 2-hour meeting. All team members were present.
 - Bryce and Alex updated user stories page
 - Jordan did some formatting for the layout of our web page
 - Going over our presentation for Iteration 2 tomorrow.
+
+### Artifacts
+- New file developed by Harrison for unit tests added
+
 ### Direction
 For the next iteration, we will be pulling in more data and making the website more efficient in displaying and being able to sift through this music data.
 
