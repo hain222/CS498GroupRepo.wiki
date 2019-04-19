@@ -95,7 +95,7 @@ I have forgotten my password and can't access my account. I need to be able to r
 Progress: Dependent upon creating accounts. 
 
 # 13
-###: Social Aspect
+### Social Aspect
 ### Priority: 2
 ### Units (Story Points): 8
 I want to be able to see what songs my friends and other users are liking and be able to save the songs that I like.
